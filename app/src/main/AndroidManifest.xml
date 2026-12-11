@@ -2,8 +2,10 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
     <application
+        android.icon="@drawable/app-icon"
+        android.roundIcon="@drawable/app-icon"
         android:allowBackup="true"
-        android:label="My App"
+        android:label="ping? PONG"
         android:supportsRtl="true"
         android:theme="@style/Theme.AppCompat.Light.DarkActionBar">
         
